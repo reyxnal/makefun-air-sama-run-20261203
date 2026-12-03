@@ -8,6 +8,7 @@ import os
 import sys
 
 JAWABAN = "Tidak: semua air H2O,"
+# Yang membedakan bukan rumusnya, melainkan bawaannya.
 ALASAN = "tapi yang menghidupi dan yang cuma membasahi beda bawaannya."
 ENTRI = f"{JAWABAN} {ALASAN}"
 BATAS = 140
